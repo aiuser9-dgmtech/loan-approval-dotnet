@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("loan-approval-dotnet")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e923d1d04da1d4c0f951512d5ff440e4e57c84e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("loan-approval-dotnet")]
 [assembly: System.Reflection.AssemblyTitleAttribute("loan-approval-dotnet")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

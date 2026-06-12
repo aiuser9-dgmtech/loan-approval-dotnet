@@ -33,3 +33,4 @@ C:\Repo\DotNet\loan-approval-dotnet\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swa
 C:\Repo\DotNet\loan-approval-dotnet\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Repo\DotNet\loan-approval-dotnet\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Repo\DotNet\loan-approval-dotnet\obj\Debug\net10.0\loan-app.EE68C717.Up2Date
+C:\Repo\DotNet\loan-approval-dotnet\obj\Debug\net10.0\loan-approval-dotnet.sourcelink.json
